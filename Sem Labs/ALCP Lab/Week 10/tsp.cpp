@@ -4,7 +4,7 @@
 #include <climits> 
 using namespace std;
 
-void tsp(int currentCity, int level, int currentCost, int count, int numCities, 
+void tsp(int currentCity, int level, int currentCost, int numCities, 
          const vector<vector<int>>& cost, vector<bool>& visitedCity, int &bestTourCost,
          vector<int>& currentPath, vector<int>& bestPath){
     if(level==numCities&&cost[currentCity][0]>0){
@@ -21,7 +21,7 @@ void tsp(int currentCity, int level, int currentCost, int count, int numCities,
             }
             visitedCity[next]=true;
             currentPath.push_back(next); 
-            tsp(next, level+1, currentCost+cost[currentCity][next], count+1, 
+            tsp(next, level+1, currentCost+cost[currentCity][next], 
                 numCities, cost, visitedCity, bestTourCost, currentPath, bestPath);  
             currentPath.pop_back();      
             visitedCity[next]=false; 
@@ -47,7 +47,7 @@ int main(){
     fill(visitedCity.begin(), visitedCity.end(), false);
     visitedCity[0]=true;
     currentPath.push_back(0); 
-    tsp(0, 1, 0, 1, nc, cost, visitedCity, bestTourCost, currentPath, bestPath);
+    tsp(0, 1, 0, nc, cost, visitedCity, bestTourCost, currentPath, bestPath);
     cout<<"TSP Minimum Tour Cost: "<<bestTourCost<<endl;
     if(bestTourCost!=INT_MAX){
         cout<<"Optimal Path: ";

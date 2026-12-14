@@ -3,6 +3,104 @@
   "configurations": [
     {
       "type": "java",
+      "name": "MethodRefDemo",
+      "request": "launch",
+      "mainClass": "MethodRefDemo",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q78",
+      "request": "launch",
+      "mainClass": "Q78",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q76",
+      "request": "launch",
+      "mainClass": "Q76",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q51",
+      "request": "launch",
+      "mainClass": "Q51",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q24",
+      "request": "launch",
+      "mainClass": "Q24",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q22",
+      "request": "launch",
+      "mainClass": "Q22",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q20",
+      "request": "launch",
+      "mainClass": "Q20",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q19",
+      "request": "launch",
+      "mainClass": "Q19",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q10",
+      "request": "launch",
+      "mainClass": "Q10",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Q1",
+      "request": "launch",
+      "mainClass": "Q1",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "Task",
+      "request": "launch",
+      "mainClass": "Task",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "ArraySwapper",
+      "request": "launch",
+      "mainClass": "Generics.ArraySwapper",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "DataContainer",
+      "request": "launch",
+      "mainClass": "Generics.DataContainer",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
+      "name": "box$Box",
+      "request": "launch",
+      "mainClass": "Generics.box$Box",
+      "projectName": "third sem_71a32d31"
+    },
+    {
+      "type": "java",
       "name": "minimart",
       "request": "launch",
       "mainClass": "minimart",

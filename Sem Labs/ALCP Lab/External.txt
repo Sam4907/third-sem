@@ -1,0 +1,54 @@
+Question 1
+
+1. Sum of N numbers
+2. Check if a number is power of 2
+3. Fast exponentiation
+
+Array and Linked List
+4. Single number
+5. Rotate array
+6. Detect cycle in linked list
+
+Stacks and Queues
+7. Next greater element
+8. Valid parantheses
+
+Trees and graphs
+10. Tree traversals
+12. Binary tree level order traversal
+13. Lowest common ancestor
+
+Heaps and priority queues
+15. Kth largest element
+
+Hashing
+17. Two sum
+
+
+Question 2
+
+Greedy
+18. Activity Selection
+19. Fractional Knapsack
+20. Job Sequencing
+
+Divide and Conquer
+21. Merge Sort
+23. Binary Search Variants
+
+Dynamic Programming
+24. Climbing Stairs
+25. Fibonnaci Number
+26. Matrix Chain Multiplication
+27. 0/1 Knapsack
+28. Longest Common Subsequence
+
+Backtracking
+29. N Queens
+30. Subset Sum
+31. Graph Colouring
+32. Hamiltonian Cycle
+
+Branch and Bound
+33. 0/1 Knapsack
+34. Travelling Salesperson 

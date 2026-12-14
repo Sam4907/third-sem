@@ -1,0 +1,7 @@
+Valid records: 20
+Invalid records: 3
+Class average: 71.15
+Top performers: Kylian (99), Gordon (95), Felix (92)
+Department averages: {CSE=64.66666666666667, ECE=85.0, IT=62.857142857142854}
+Below marks count: 3
+Below attendance count: 6

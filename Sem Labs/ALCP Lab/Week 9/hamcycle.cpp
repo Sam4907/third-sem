@@ -2,7 +2,7 @@
 #include <vector>
 using namespace std;
 
-int V=4;
+int V=5;
 
 bool isSafe(vector<int>&path, int v, int pos, vector<vector<int>>graph){
     if(!graph[path[pos-1]][v]){
@@ -43,12 +43,9 @@ int main(){
     path[0]=0;
     int m=0;
     int s=0;
-    vector<vector<int>>graph1={{0, 0, 1, 1}, {1, 1, 1, 0}, {1, 0, 1, 0}, {1, 0, 0, 1}};
-    vector<vector<int>>graph2={{0, 0, 1, 1}, {1, 1, 0, 1}, {1, 1, 1, 1}, {1, 1, 0, 1}};
-    hamcycle(path, 1, m, graph1);
-    if(m==0){
-        cout<<"No cycle detected"<<endl;
-    }
+    //vector<vector<int>>graph1={{0, 0, 1, 1}, {1, 1, 1, 0}, {1, 0, 1, 0}, {1, 0, 0, 1}};
+    vector<vector<int>>graph2={{0, 1, 1, 0, 1}, {1, 0, 1, 0, 1}, {1, 1, 0, 1, 0}, {0, 0, 1, 0, 1}, {1, 1, 0, 1, 0}};
+
     hamcycle(path, 1, s, graph2);
     if(s==0){
         cout<<"No cycle detected"<<endl;

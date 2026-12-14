@@ -1,0 +1,10 @@
+The loop-based and Stream-based approaches produce identical mathematical results. The Stream-based approach is used for its superior readability and maintainability, as it replaces explicit state tracking and empty-list checks with a single declarative line.
+
+Program Structure
+• Reading the file: The program opens a file called students.csv and reads it line by line.
+• Checking the data: It looks at each line to make sure it has a name, roll number, department, marks and attendance. If any data is missing, broken or wrong, it moves that line to an error list.
+• Sorting into lists: Good records go into a main list. Students with marks under 40 go into a low-marks list and students with attendance under 75% go into a low-attendance list.
+• Saving and showing results: It calculates the class average, finds the top 3 students and groups averages by department. Finally, it saves all this information into text files and prints it on the terminal screen at the same time.
+
+Conclusion
+The program is built as a step-by-step pipeline that safely handles bad data without crashing. The stream approach is the best choice for calculating the final numbers because it keeps the code short, clean, and easy to read. It lets Java handle the math and empty list checks automatically, which prevents basic coding mistakes.

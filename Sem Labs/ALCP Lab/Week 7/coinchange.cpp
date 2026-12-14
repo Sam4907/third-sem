@@ -2,7 +2,7 @@
 #include <vector>
 using namespace std;
 
-int coinChange(vector<int>& coins, int amount) {
+int coinChange(vector<int>& coins, int amount){
     vector<int>v(amount+1, amount+1);
     v[0]=0;
     for(int i=1; i<=amount; i++){
